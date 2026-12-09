@@ -1,0 +1,2 @@
+# DARS-Fusion preservation package
+Private staging only; not publication-approved. Exploratory development, candidate superiority not established. Do not publish third-party PDFs, raw datasets, identifiers or predictions without reviewing rights and privacy. Original notebooks preserved; model export notebook refits models, not recovery of original fitted objects. Compare rerun predictions against original final archive before claiming equivalence. Joblib files must only be loaded from trusted sources.
